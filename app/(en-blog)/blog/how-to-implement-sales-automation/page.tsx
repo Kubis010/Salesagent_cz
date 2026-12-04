@@ -8,7 +8,6 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://salesagent.cz/blog/how-to-implement-sales-automation',
     languages: {
-      cs: 'https://salesagent.cz/blog/jak-zavest-automatizaci-prodeje-ve-firme',
       en: 'https://salesagent.cz/blog/how-to-implement-sales-automation',
       'x-default': 'https://salesagent.cz/blog/how-to-implement-sales-automation',
     },
@@ -69,7 +68,7 @@ export default function Page() {
             datePublished: '2025-02-12',
             dateModified: '2025-02-12',
             inLanguage: 'en',
-            author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+            author: { '@type': 'Person', name: 'Peter Kubiš' },
             publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
             mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/how-to-implement-sales-automation' },
           }),
@@ -111,7 +110,7 @@ export default function Page() {
         </h1>
 
         <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '40px' }}>
-          12 February 2025 · SalesAgent.cz
+          12 February 2025 · Peter Kubiš
         </p>
 
         <div style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', display: 'flex', flexDirection: 'column', gap: '24px' }}>

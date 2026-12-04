@@ -40,7 +40,7 @@ const jsonLd = {
   datePublished: '2026-08-05',
   dateModified: '2026-08-05',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/jak-vyuzit-ai-v-prodeji' },
 }
@@ -90,6 +90,7 @@ export default function JakVyuzitAiVProdejiPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Jak oslovit víc firem v B2B: praktický průvodce outreachem
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Spousta firem ví, že by měly využívat AI v prodeji, ale neví, kde začít. Tenhle článek není o teorii — je o tom, co konkrétně AI v B2B obchodě dělá, jak to nastavit a co od toho reálně čekat.
             </p>

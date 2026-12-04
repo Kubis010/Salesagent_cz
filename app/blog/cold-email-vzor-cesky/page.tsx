@@ -40,7 +40,7 @@ const jsonLd = {
   datePublished: '2026-08-03',
   dateModified: '2026-09-10',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/cold-email-vzor-cesky' },
 }
@@ -149,6 +149,7 @@ export default function ColdEmailVzorPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Cold e-mail vzor česky: 3 šablony pro B2B oslovení
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Tři konkrétní vzory cold e-mailů pro B2B outreach v češtině — s vysvětlením logiky každé šablony, co v ní funguje a jak ji přizpůsobit svému oboru. Včetně povinné GDPR patičky.
             </p>

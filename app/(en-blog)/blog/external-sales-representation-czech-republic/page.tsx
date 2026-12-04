@@ -44,11 +44,7 @@ const jsonLd = {
   datePublished: '2026-07-27',
   dateModified: '2026-07-27',
   inLanguage: 'en',
-  author: {
-    '@type': 'Organization',
-    name: 'SalesAgent.cz',
-    url: 'https://salesagent.cz',
-  },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: {
     '@type': 'Organization',
     name: 'Sales Robots s.r.o.',
@@ -125,6 +121,7 @@ export default function ExternalSalesRepCzPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               External Sales Representation in Czech Republic: How to Start Without Risk
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>By Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Most companies entering Czech Republic face the same dilemma: hiring a local sales rep
               is expensive and slow, but without someone on the ground, nothing moves. There is a

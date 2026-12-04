@@ -28,8 +28,8 @@ export function middleware(request: NextRequest) {
     return new NextResponse(null, { status: 404, headers: { 'X-Robots-Tag': 'noindex' } })
   }
   if (
-    pathname.startsWith('/blog') ||
-    pathname.startsWith('/czech-business-companies-register')
+    (pathname === '/blog' || pathname.startsWith('/blog/')) ||
+    pathname === '/czech-business-companies-register'
   ) {
     return NextResponse.next()
   }
@@ -48,7 +48,21 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(url)
   }
 
-  // Redirect subpaths to locale prefix
+  // Only known legacy paths get a locale redirect. Unknown paths remain 404.
+  const legacyCsPaths = new Set([
+    '/automatizace-obchodu-claude-chatgpt', '/automatizovane-osloveni',
+    '/b2b-lead-generation', '/blog', '/client-reactivation', '/how-it-works',
+    '/linkedin-outreach', '/privacy', '/reaktivace-klientu', '/resources',
+    '/vlastni-outbound', '/workshop',
+    '/resources/czech-business-companies-register',
+    '/guides/b2b-lead-generation-in-the-czech-republic',
+    '/guides/b2b-market-research-agency-czech-republic',
+    '/guides/czech-market-entry-for-b2b-companies',
+    '/guides/expand-b2b-sales-to-czech-republic',
+  ])
+  if (!legacyCsPaths.has(pathname)) return new NextResponse(null, { status: 404 })
+
+  // Redirect existing legacy paths to the locale prefix.
   const url = request.nextUrl.clone()
   url.pathname = `/${defaultLocale}${pathname}`
   return NextResponse.redirect(url, 301)

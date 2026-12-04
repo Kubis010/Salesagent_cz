@@ -40,7 +40,7 @@ const jsonLd = {
   datePublished: '2026-07-26',
   dateModified: '2026-07-26',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/ai-pro-obchod-a-prodej' },
 }
@@ -90,6 +90,7 @@ export default function AiProObchodPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               AI v oslovování firem: jak mění B2B prospecting a outreach
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               AI pro obchod a prodej přestala být tématem konferencí a stala se každodenní realitou. Firmy, které ji využívají, oslovují víc firem, personalizují rychleji a uzavírají obchody s nižšími náklady. Co přesně AI v prodeji dělá — a kde skutečně přidává hodnotu?
             </p>

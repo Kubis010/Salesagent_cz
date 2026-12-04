@@ -43,7 +43,7 @@ const articleSchema = {
   datePublished: '2026-08-11',
   dateModified: '2026-08-11',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/jak-personalizovat-cold-emaily-ai' },
 }
@@ -112,7 +112,7 @@ export default function Page() {
           Jak AI personalizuje cold emaily — bez šablon, bez proměnných
         </h1>
         <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '48px' }}>
-          15. března 2025 · SalesAgent.cz
+          15. března 2025 · Peter Kubiš
         </p>
 
         <div style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', display: 'flex', flexDirection: 'column', gap: '24px' }}>

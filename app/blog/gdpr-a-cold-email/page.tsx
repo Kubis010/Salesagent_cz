@@ -41,7 +41,7 @@ const jsonLd = {
   datePublished: '2026-08-05',
   dateModified: '2026-09-10',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/gdpr-a-cold-email' },
 }
@@ -91,6 +91,7 @@ export default function GdprColdEmailPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               GDPR a cold e-mail: Co říká ÚOOÚ a co to mění
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Zákon č. 480/2004 Sb. nerozlišuje mezi fyzickou a právnickou osobou. Posílání cold e-mailů bez předchozího souhlasu je formálně v rozporu se zákonem — i na firemní adresy. Tady je, co z toho vyplývá a jak se to řeší v praxi.
             </p>

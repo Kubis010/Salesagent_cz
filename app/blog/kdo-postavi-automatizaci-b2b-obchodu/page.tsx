@@ -44,7 +44,7 @@ const articleSchema = {
   datePublished: '2026-09-14',
   dateModified: '2026-09-15',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/kdo-postavi-automatizaci-b2b-obchodu' },
 }
@@ -137,7 +137,7 @@ export default function Page() {
           Kdo v ČR postaví a rozjede automatizaci B2B obchodu na klíč?
         </h1>
         <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '48px' }}>
-          14. září 2026 · SalesAgent.cz
+          14. září 2026 · Peter Kubiš
         </p>
 
         <div style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', display: 'flex', flexDirection: 'column', gap: '24px' }}>

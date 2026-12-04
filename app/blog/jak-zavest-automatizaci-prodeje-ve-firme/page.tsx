@@ -46,7 +46,7 @@ const articleSchema = {
   headline: 'Automatizace prodeje a obchodu: co automatizovat v outboundu a co ne',
   description: DESCRIPTION, image: 'https://salesagent.cz/blog/automatizace-prodeje.jpg',
   datePublished: '2025-04-10', dateModified: '2026-10-05', inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz', logo: { '@type': 'ImageObject', url: 'https://salesagent.cz/logo.svg' } },
   mainEntityOfPage: { '@type': 'WebPage', '@id': URL },
 }
@@ -70,6 +70,7 @@ export default function Page() {
         <h1 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: 'clamp(28px, 4vw, 42px)', fontWeight: 700, letterSpacing: '-0.025em', lineHeight: 1.2, marginBottom: '16px' }}>
           Automatizace prodeje a obchodu: co automatizovat v outboundu a co ne
         </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
         <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '32px' }}>
           SalesAgent.cz · Publikováno 10. dubna 2025 · Aktualizováno 5. října 2026
         </p>

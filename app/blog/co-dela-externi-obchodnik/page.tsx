@@ -41,7 +41,7 @@ const jsonLd = {
   datePublished: '2026-07-29',
   dateModified: '2026-07-29',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/co-dela-externi-obchodnik' },
 }
@@ -91,6 +91,7 @@ export default function CoDElaExterniObchodnikPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Co dělá externí obchodník / sales manager?
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Firma se rozhodne pro externího obchodníka — ale co přesně od něj čekat? Jaká je jeho každodenní práce, co by měl umět, jaké nástroje používat a podle čeho hodnotit výsledky?
             </p>

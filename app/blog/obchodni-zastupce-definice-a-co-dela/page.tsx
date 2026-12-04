@@ -41,7 +41,7 @@ const articleSchema = {
   description: 'Kompletní definice role obchodního zástupce — aktivity, odpovědnosti, dovednosti a co pozice znamená v B2B prodeji.',
   image: 'https://salesagent.cz/og-image.jpg',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/obchodni-zastupce-definice-a-co-dela' },
   datePublished: '2025-01-09',
@@ -133,7 +133,7 @@ export default function Page() {
           </h1>
 
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid var(--border)' }}>
-            <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>SalesAgent.cz</span>
+            <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>Peter Kubiš</span>
             <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>·</span>
             <time dateTime="2025-01-09" style={{ fontSize: '13px', color: 'var(--text-muted)' }}>
               9. ledna 2025

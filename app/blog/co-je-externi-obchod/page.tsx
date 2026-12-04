@@ -41,7 +41,7 @@ const jsonLd = {
   datePublished: '2026-08-01',
   dateModified: '2026-08-01',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/co-je-externi-obchod' },
 }
@@ -91,6 +91,7 @@ export default function CoJeExterniObchodPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Co je to externí obchod a jak funguje externí obchodník?
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Stále více firem místo náboru interního obchodníka volí externího specialistu. Co přesně tento model znamená, jak funguje v praxi a proč může být levnější a rychlejší než klasické zaměstnání?
             </p>

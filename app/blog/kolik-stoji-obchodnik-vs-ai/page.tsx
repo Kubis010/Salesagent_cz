@@ -40,7 +40,7 @@ const jsonLd = {
   datePublished: '2026-07-25',
   dateModified: '2026-07-25',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/kolik-stoji-obchodnik-vs-ai' },
 }
@@ -104,6 +104,7 @@ export default function KolikStojiObchodnikPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Kolik stojí obchodní zástupce vs. AI outreach?
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Reálné srovnání nákladů, výkonu a schopností: kdy se vyplatí najmout obchodníka a kdy je AI outreach lepší investice. S konkrétními čísly pro český trh.
             </p>

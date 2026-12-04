@@ -69,7 +69,7 @@ export default function Page() {
             datePublished: '2025-02-05',
             dateModified: '2025-02-05',
             inLanguage: 'en',
-            author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+            author: { '@type': 'Person', name: 'Peter Kubiš' },
             publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
             mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/sales-automation-ai-b2b-outreach' },
           }),
@@ -111,7 +111,7 @@ export default function Page() {
         </h1>
 
         <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '40px' }}>
-          5 February 2025 · SalesAgent.cz
+          5 February 2025 · Peter Kubiš
         </p>
 
         <div style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', display: 'flex', flexDirection: 'column', gap: '24px' }}>

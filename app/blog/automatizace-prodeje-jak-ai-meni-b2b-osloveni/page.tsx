@@ -44,7 +44,7 @@ const articleSchema = {
   description: 'AI automatizace B2B obchodu nahrazuje rutinní prospekting. Co se ve vašem pipeline skutečně změní — a co to znamená pro váš obchodní tým.',
   image: 'https://salesagent.cz/blog/arrows.jpg',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/automatizace-prodeje-jak-ai-meni-b2b-osloveni' },
   datePublished: '2025-02-05',
@@ -123,7 +123,7 @@ export default function Page() {
         </h1>
 
         <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '40px' }}>
-          5. února 2025 · SalesAgent.cz
+          5. února 2025 · Peter Kubiš
         </p>
 
         <div style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', display: 'flex', flexDirection: 'column', gap: '24px' }}>

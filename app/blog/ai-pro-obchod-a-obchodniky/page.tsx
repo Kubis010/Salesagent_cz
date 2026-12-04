@@ -40,7 +40,7 @@ const jsonLd = {
   datePublished: '2026-08-04',
   dateModified: '2026-09-25',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/ai-pro-obchod-a-obchodniky' },
 }
@@ -139,6 +139,7 @@ export default function AiProObchodPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Systém oslovování firem pro B2B obchodníky
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Jednotlivé AI nástroje nic nevyřeší. Skutečný efekt přichází, když je celý obchodní proces propojený — od <Link href="/cs/b2b-lead-generation" style={{ color: '#FF6B4A', textDecoration: 'underline' }}>vyhledávání B2B leadů</Link> přes kvalifikaci a <Link href="/cs/linkedin-outreach" style={{ color: '#FF6B4A', textDecoration: 'underline' }}>LinkedIn outreach</Link> až po CRM, které celý systém řídí. Takhle to nastavujeme.
             </p>

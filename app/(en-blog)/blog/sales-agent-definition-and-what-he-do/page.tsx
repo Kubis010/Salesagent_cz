@@ -40,11 +40,7 @@ const articleSchema = {
   description:
     'Full definition of the sales agent role — activities, responsibilities, skills required and what the position means in B2B sales.',
   url: 'https://salesagent.cz/blog/sales-agent-definition-and-what-he-do',
-  author: {
-    '@type': 'Organization',
-    name: 'SalesAgent.cz',
-    url: 'https://salesagent.cz',
-  },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: {
     '@type': 'Organization',
     name: 'Sales Robots s.r.o.',
@@ -162,7 +158,7 @@ export default function SalesAgentDefinitionPage() {
           </h1>
 
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center', marginBottom: '40px', paddingBottom: '32px', borderBottom: '1px solid var(--border)' }}>
-            <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>SalesAgent.cz</span>
+            <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>Peter Kubiš</span>
             <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>·</span>
             <time dateTime="2025-01-09" style={{ fontSize: '13px', color: 'var(--text-muted)' }}>
               January 9, 2025

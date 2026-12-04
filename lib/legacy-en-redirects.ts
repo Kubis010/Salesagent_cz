@@ -1,5 +1,6 @@
 // Historical English URLs. Keep the middleware and Next.js redirects in sync.
 export const legacyEnRedirects: Record<string, string> = {
+  '/blog/fractional-obchodni-reditel': '/cs/externi-obchod',
   '/cs/externi-obchodni-reditel': '/cs/externi-obchod',
   '/externi-obchodni-reditel': '/cs/externi-obchod',
   '/guides': '/en/resources',

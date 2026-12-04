@@ -40,7 +40,7 @@ const jsonLd = {
   datePublished: '2026-07-28',
   dateModified: '2026-07-28',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/jak-oslovit-firmy-bez-databaze' },
 }
@@ -147,6 +147,7 @@ export default function JakOslovitFirmyPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Jak oslovit firmy bez koupené databáze kontaktů
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Koupená databáze kontaktů je drahá, zastaralá a plná neaktivních firem. Jak najít relevantní B2B kontakty z veřejných zdrojů a oslovit je způsobem, který dostane odpovědi.
             </p>

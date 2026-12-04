@@ -40,7 +40,7 @@ const jsonLd = {
   datePublished: '2026-08-05',
   dateModified: '2026-08-05',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/follow-up-email-vzor' },
 }
@@ -136,6 +136,7 @@ export default function FollowUpEmailVzorPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Follow-up e-mail vzor: 3 šablony, které fungují v B2B
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Většina obchodů nevzniká po prvním e-mailu. Ale špatný follow-up udělá víc škody než žádný. Tady jsou 3 vzory, které netlačí, přinášejí nový argument a jsou krátké — přesně tak, jak to funguje.
             </p>

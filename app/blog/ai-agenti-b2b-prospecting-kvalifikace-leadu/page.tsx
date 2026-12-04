@@ -39,7 +39,7 @@ const jsonLd = {
   datePublished: '2026-08-06',
   dateModified: '2026-08-06',
   inLanguage: 'cs',
-  author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/ai-agenti-b2b-prospecting-kvalifikace-leadu' },
 }
@@ -140,6 +140,7 @@ export default function AiAgentiProspektingPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Jak využít AI agenty pro B2B prospecting a kvalifikaci leadů
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Obchodník stráví většinu času hledáním firem a zjišťováním, jestli vůbec stojí za oslovení. AI agent tohle udělá za něj — zajistí celé <Link href="/cs/b2b-lead-generation" style={{ color: '#22A06B', textDecoration: 'underline' }}>generování B2B leadů</Link>, přečte jejich weby, vyhodnotí shodu s vaším ICP a zajistí <Link href="/cs/automatizovane-osloveni" style={{ color: '#22A06B', textDecoration: 'underline' }}>automatizované oslovení</Link> těch správných. Tady je, jak to funguje.
             </p>

@@ -47,11 +47,7 @@ const jsonLd = {
   datePublished: '2026-07-16',
   dateModified: '2026-07-16',
   inLanguage: 'cs',
-  author: {
-    '@type': 'Organization',
-    name: 'SalesAgent.cz',
-    url: 'https://salesagent.cz',
-  },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: {
     '@type': 'Organization',
     name: 'Sales Robots s.r.o.',
@@ -124,6 +120,7 @@ export default function CrmNaMiruPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               CRM pro obchodní tým: proč generické systémy nevyhovují
             </h1>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginTop: '12px', marginBottom: '20px' }}>Autor: Peter Kubiš</p>
             <p className="text-xl text-gray-300 leading-relaxed">
               Salesforce, HubSpot, Pipedrive — znáte je. Jsou populární, mají tisíce funkcí a stojí
               tisíce korun měsíčně. Jenže pro většinu B2B firem jsou jako švýcarský nůž s padesáti

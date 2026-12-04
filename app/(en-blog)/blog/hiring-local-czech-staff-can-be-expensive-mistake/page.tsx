@@ -44,11 +44,7 @@ const jsonLd = {
   dateModified: '2026-08-04',
   inLanguage: 'en',
   image: 'https://salesagent.cz/blog/expensive.jpg',
-  author: {
-    '@type': 'Organization',
-    name: 'SalesAgent.cz',
-    url: 'https://salesagent.cz',
-  },
+  author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: {
     '@type': 'Organization',
     name: 'Sales Robots s.r.o.',
@@ -133,7 +129,7 @@ export default function Page() {
         </h1>
 
         <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '40px' }}>
-          4 August 2026 · SalesAgent.cz
+          4 August 2026 · Peter Kubiš
         </p>
 
         <div style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', display: 'flex', flexDirection: 'column', gap: '24px' }}>
