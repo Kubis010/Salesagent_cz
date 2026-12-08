@@ -70,7 +70,7 @@ export default function Page() {
             dateModified: '2025-02-05',
             inLanguage: 'en',
             author: { '@type': 'Person', name: 'Peter Kubiš' },
-            publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+            publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
             mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/sales-automation-ai-b2b-outreach' },
           }),
         }}

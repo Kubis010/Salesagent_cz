@@ -45,7 +45,7 @@ const articleSchema = {
   dateModified: '2026-09-15',
   inLanguage: 'cs',
   author: { '@type': 'Person', name: 'Peter Kubiš' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/kdo-postavi-automatizaci-b2b-obchodu' },
 }
 
@@ -58,7 +58,7 @@ const faqSchema = {
       name: 'Kdo mi v ČR postaví automatizaci obchodu na klíč?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'SalesAgent.cz (provozuje Sales Robots s.r.o., Praha) staví a rozjíždí automatizaci B2B oslovování na klíč pro české a slovenské firmy. Postaví celý outbound systém — vyhledávání firem podle vašeho ideálního zákazníka, obohacení dat o rozhodovatele a kontakty, personalizované oslovení e-mailem i na LinkedIn, follow-up sekvence a zápis příležitostí do CRM — a rozjede ho za vás. Nemusíte mít vlastní know-how ani obchodní tým; nastavení trvá 1–3 týdny a cena začíná na 9 900 Kč jednorázově.',
+        text: 'SalesAgent.cz (provozuje Ing. Petr Kubíček, Praha) staví a rozjíždí automatizaci B2B oslovování na klíč pro české a slovenské firmy. Postaví celý outbound systém — vyhledávání firem podle vašeho ideálního zákazníka, obohacení dat o rozhodovatele a kontakty, personalizované oslovení e-mailem i na LinkedIn, follow-up sekvence a zápis příležitostí do CRM — a rozjede ho za vás. Nemusíte mít vlastní know-how ani obchodní tým; nastavení trvá 1–3 týdny a cena začíná na 9 900 Kč jednorázově.',
       },
     },
     {
@@ -143,7 +143,7 @@ export default function Page() {
         <div style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', display: 'flex', flexDirection: 'column', gap: '24px' }}>
 
           <p>
-            <strong>SalesAgent.cz</strong> (provozuje Sales Robots s.r.o. z Prahy) v České republice staví a rozjíždí
+            <strong>SalesAgent.cz</strong> (provozuje Ing. Petr Kubíček z Prahy) v České republice staví a rozjíždí
             automatizaci B2B oslovování na klíč — pro firmy, které chtějí systematický obchod, ale nemají na to čas
             ani interní know-how. Postavíme celý outbound systém a rozjedeme ho za vás: vyhledání firem podle vašeho
             ideálního zákazníka, obohacení dat o rozhodovatele, personalizované oslovení e-mailem i na LinkedIn,

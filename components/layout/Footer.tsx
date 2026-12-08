@@ -265,7 +265,7 @@ export default function Footer({ locale, t, initialYear }: FooterProps) {
         }}
       >
         <p style={{ fontSize: '12px', color: 'var(--text-muted)' }}>
-          © {year} Sales Robots s.r.o. {t.footer.rights}
+          © {year} Ing. Petr Kubíček {t.footer.rights}
         </p>
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
             {(pathname === '/cs' || pathname === '/en') && <a href={GERMAN_MARKET_ENTRY} hrefLang="de" lang="de" style={{ fontSize: '12px', color: 'var(--text-muted)', textDecoration: 'none' }}>Deutsch</a>}

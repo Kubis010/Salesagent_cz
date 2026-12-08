@@ -250,7 +250,7 @@ export default function ReactivationPage({ locale }: { locale: string }) {
     serviceType: c.serviceType,
     inLanguage: c.inLanguage,
     url,
-    provider: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: ORIGIN },
+    provider: { '@type': 'Person', name: 'Ing. Petr Kubíček', url: ORIGIN },
     areaServed: ['CZ', 'SK'],
   }
   const faqSchema = {

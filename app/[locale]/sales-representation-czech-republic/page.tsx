@@ -49,8 +49,8 @@ const jsonLdEn = {
   description:
     'Local B2B sales representation for international companies in the Czech Republic: market research, outreach, first meetings and, by agreement, support at local negotiations.',
   provider: {
-    '@type': 'Organization',
-    name: 'Sales Robots s.r.o.',
+    '@type': 'Person',
+    name: 'Ing. Petr Kubíček',
     url: 'https://salesagent.cz',
   },
   areaServed: {
@@ -68,8 +68,8 @@ const jsonLdCs = {
   description:
     'Outsourcovaný externí obchodník jako služba. AI vyhledá firmy, prostuduje jejich weby a osloví je personalizovanými zprávami. Vy se věnujete jednání a uzavírání — my dodáme zájemce.',
   provider: {
-    '@type': 'Organization',
-    name: 'Sales Robots s.r.o.',
+    '@type': 'Person',
+    name: 'Ing. Petr Kubíček',
     url: 'https://salesagent.cz',
   },
   areaServed: {

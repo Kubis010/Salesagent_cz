@@ -141,7 +141,7 @@ export const en: Translations = {
   founder: {
     label: 'Who is behind it',
     name: 'SalesAgent.cz',
-    role: 'Sales Robots s.r.o.',
+    role: 'SalesAgent.cz',
     body: 'Over 20 years in B2B sales, including senior and leadership roles. I represent international companies in the Czech market and help clients find prospects, prepare for meetings and navigate local business discussions. The scope of my involvement is agreed with each client.',
     credentials: [
       { value: '20+', label: 'years in B2B sales' },
@@ -289,7 +289,7 @@ export const en: Translations = {
       body: 'You are not buying an app you have to operate. We run the prospecting and outreach for you on a fixed-price trial — you take the meetings.',
     },
     team: {
-      title: 'Behind SalesAgent.cz: Sales Robots s.r.o.',
+      title: 'Behind SalesAgent.cz',
       body: 'We are a Prague-based company running outsourced B2B sales for foreign and Czech companies. We stand on our own outreach infrastructure — LinkedIn automation (salesbot), live demo (salesrobots) and custom development (aidevs).',
     },
   },
@@ -309,9 +309,9 @@ export const en: Translations = {
       error: 'Something went wrong. Please try again.',
     },
     info: {
-      company: 'Sales Robots s.r.o.',
-      ico: 'Company no.: 09586563',
-      address: 'Generala Sisky 2082/26, Prague - Modrany',
+      company: 'Ing. Petr Kubíček',
+      ico: 'Company no.: 74388738',
+      address: 'Generála Šišky 2082/26, 143 00 Prague, Czech Republic',
       email: 'info@salesagent.cz',
     },
   },
@@ -324,8 +324,8 @@ export const en: Translations = {
       register: 'Czech Business Register',
       privacy: 'Privacy Policy',
     },
-    company: 'Sales Robots s.r.o., Company no. 09586563',
-    address: 'Generala Sisky 2082/26, Prague - Modrany',
+    company: 'Ing. Petr Kubíček, Company no. 74388738',
+    address: 'Generála Šišky 2082/26, 143 00 Prague, Czech Republic',
     rights: 'All rights reserved.',
   },
   register: {

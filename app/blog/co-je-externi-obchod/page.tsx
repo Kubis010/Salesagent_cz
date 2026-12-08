@@ -42,7 +42,7 @@ const jsonLd = {
   dateModified: '2026-08-01',
   inLanguage: 'cs',
   author: { '@type': 'Person', name: 'Peter Kubiš' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/co-je-externi-obchod' },
 }
 

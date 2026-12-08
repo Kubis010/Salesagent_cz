@@ -47,7 +47,7 @@ const articleSchema = {
   description: DESCRIPTION, image: 'https://salesagent.cz/blog/automatizace-prodeje.jpg',
   datePublished: '2025-04-10', dateModified: '2026-10-05', inLanguage: 'cs',
   author: { '@type': 'Person', name: 'Peter Kubiš' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz', logo: { '@type': 'ImageObject', url: 'https://salesagent.cz/logo.svg' } },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz', logo: { '@type': 'ImageObject', url: 'https://salesagent.cz/logo.svg' } },
   mainEntityOfPage: { '@type': 'WebPage', '@id': URL },
 }
 const faqSchema = {

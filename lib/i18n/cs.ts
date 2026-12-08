@@ -135,7 +135,7 @@ export const cs = {
   founder: {
     label: 'Kdo za tím stojí',
     name: 'SalesAgent.cz',
-    role: 'Sales Robots s.r.o.',
+    role: 'SalesAgent.cz',
     body: 'Přes 20 let v B2B obchodu, roky v seniorních a vedoucích rolích. Automatizaci stavíme na vlastní infrastruktuře — LinkedIn automatizace, Prezentér i custom vývoj. Neprodávám cizí nástroj — nasadím vám systém a řídím ho, aby vám chodily schůzky se zájemci.',
     credentials: [
       { value: '20+', label: 'let v B2B obchodu' },
@@ -295,7 +295,7 @@ export const cs = {
       body: 'Nekupujete si aplikaci, kterou musíte sami obsluhovat. Systém vám nasadíme na míru a jedeme ho za vás — vám chodí schůzky se zájemci.',
     },
     team: {
-      title: 'Za systémem je Sales Robots s.r.o.',
+      title: 'Za systémem je SalesAgent.cz',
       body: 'Jsme česká firma, která staví a řídí AI prodejní systémy. Stojíme na vlastní infrastruktuře — LinkedIn automatizace (salesbot), Prezentér (salesrobots) i custom vývoj (aidevs).',
     },
   },
@@ -315,9 +315,9 @@ export const cs = {
       error: 'Něco se nepovedlo. Zkuste to prosím znovu.',
     },
     info: {
-      company: 'Sales Robots s.r.o.',
-      ico: 'IČO: 09586563',
-      address: 'Generála Šišky 2082/26, Praha – Modřany',
+      company: 'Ing. Petr Kubíček',
+      ico: 'IČO: 74388738',
+      address: 'Generála Šišky 2082/26, 143 00 Praha',
       email: 'info@salesagent.cz',
     },
   },
@@ -330,8 +330,8 @@ export const cs = {
       register: 'Český obchodní rejstřík',
       privacy: 'Ochrana osobních údajů',
     },
-    company: 'Sales Robots s.r.o., IČO 09586563',
-    address: 'Generála Šišky 2082/26, Praha – Modřany',
+    company: 'Ing. Petr Kubíček, IČO 74388738',
+    address: 'Generála Šišky 2082/26, 143 00 Praha',
     rights: 'Všechna práva vyhrazena.',
   },
   register: {

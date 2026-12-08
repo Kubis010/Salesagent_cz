@@ -8,11 +8,11 @@ import { posts } from '@/lib/blog-posts'
 
 const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'Sales Robots s.r.o.',
+  '@type': 'Person',
+  name: 'Ing. Petr Kubíček',
+  identifier: '74388738',
   alternateName: 'SalesAgent.cz',
   url: 'https://salesagent.cz',
-  logo: 'https://salesagent.cz/logo.svg',
   contactPoint: {
     '@type': 'ContactPoint',
     email: 'info@salesagent.cz',
@@ -22,10 +22,10 @@ const organizationSchema = {
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Generála Šišky 2082/26',
-    addressLocality: 'Praha – Modřany',
+    addressLocality: 'Praha',
+    postalCode: '143 00',
     addressCountry: 'CZ',
   },
-  sameAs: ['https://salesrobots.cz'],
 }
 
 export default function BlogDocument({ children, lang }: { children: React.ReactNode; lang: 'cs' | 'en' }) {

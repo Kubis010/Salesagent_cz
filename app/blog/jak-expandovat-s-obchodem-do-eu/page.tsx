@@ -43,7 +43,7 @@ const articleSchema = {
   image: 'https://salesagent.cz/og-image.jpg',
   inLanguage: 'cs',
   author: { '@type': 'Person', name: 'Peter Kubiš' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/jak-expandovat-s-obchodem-do-eu' },
   datePublished: '2025-01-15',
   dateModified: '2025-01-15',

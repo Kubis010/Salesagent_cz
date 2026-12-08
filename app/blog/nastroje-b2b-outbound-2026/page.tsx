@@ -45,7 +45,7 @@ export default function Page() {
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title, description,
       image: `https://salesagent.cz${image}`, datePublished: date, dateModified: date, inLanguage: 'cs',
       author: { '@type': 'Person', name: 'Peter Kubiš' },
-      publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+      publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
       mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },

@@ -90,10 +90,10 @@ export async function generateMetadata({
 
 const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'Sales Robots s.r.o.',
+  '@type': 'Person',
+  name: 'Ing. Petr Kubíček',
+  identifier: '74388738',
   url: 'https://salesagent.cz',
-  logo: 'https://salesagent.cz/logo.svg',
   contactPoint: {
     '@type': 'ContactPoint',
     email: 'info@salesagent.cz',
@@ -103,10 +103,10 @@ const organizationSchema = {
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Generála Šišky 2082/26',
-    addressLocality: 'Praha – Modřany',
+    addressLocality: 'Praha',
+    postalCode: '143 00',
     addressCountry: 'CZ',
   },
-  sameAs: ['https://salesrobots.cz'],
 }
 
 function getServiceSchema(isCzech: boolean) {
@@ -115,7 +115,7 @@ function getServiceSchema(isCzech: boolean) {
     '@type': 'Service',
     name: isCzech ? 'Řízená automatizace B2B obchodu' : 'Czech market entry and outsourced sales representation',
     alternateName: isCzech ? 'External sales representation Czech Republic' : 'External sales representation Czech Republic',
-    provider: { '@type': 'Organization', name: 'Sales Robots s.r.o.' },
+    provider: { '@type': 'Person', name: 'Ing. Petr Kubíček' },
     serviceType: isCzech ? 'Automatizace B2B obchodu' : 'Outsourced B2B sales representation and market entry',
     description: isCzech
       ? 'Nasadíme a řídíme automatizaci B2B oslovování: vyhledání firem, e-mail a LinkedIn outreach, zahřátí a předání schůzek se zájemci vašemu obchodníkovi. Součástí nabídky je i externí reaktivace neaktivních klientů telefonem, e-mailem a přes LinkedIn.'

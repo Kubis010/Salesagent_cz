@@ -149,7 +149,7 @@ const articleSchema = {
   author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: {
     '@type': 'Organization',
-    name: 'Sales Robots s.r.o.',
+    name: 'SalesAgent.cz',
     url: 'https://salesagent.cz',
     logo: { '@type': 'ImageObject', url: 'https://salesagent.cz/logo.svg' },
   },
@@ -216,7 +216,7 @@ export default async function GuideCzechMarketEntry({
           </nav>
 
           <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '14px' }}>
-            Playbook · By Peter Kubiš, Sales Robots s.r.o. · Updated <time dateTime="2026-11-27">27 November 2026</time>
+            Playbook · By Peter Kubiš, SalesAgent.cz · Updated <time dateTime="2026-11-27">27 November 2026</time>
           </p>
           <h1 style={{
             fontFamily: 'Space Grotesk, sans-serif',

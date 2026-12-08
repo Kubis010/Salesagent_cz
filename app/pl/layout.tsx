@@ -23,10 +23,10 @@ export default function PolishLayout({ children }: { children: React.ReactNode }
     <footer className="de-footer"><div>
       <Image src="/logo.svg" alt="SalesAgent.cz" width={180} height={36} />
       <p>Sprzedaż B2B i wsparcie wejścia na rynek czeski.</p>
-      <address>Sales Robots s.r.o. · IČO (numer identyfikacyjny firmy): 09586563<br />Generála Šišky 2082/26, Praha – Modřany, Czechy</address>
+      <address>Ing. Petr Kubíček · IČO (numer identyfikacyjny firmy): 74388738<br />Generála Šišky 2082/26, 143 00 Praha, Czechy</address>
       <p><a href="mailto:info@salesagent.cz">info@salesagent.cz</a> · <a href="tel:+420777591503">+420 777 591 503</a></p>
       <nav aria-label="Dodatkowe informacje"><a href="/en/privacy" hrefLang="en">Prywatność (po angielsku)</a><a href="/en/about" hrefLang="en">O nas (po angielsku)</a><MarketEntryLanguageLinks locale="pl" /></nav>
-      <p>© {new Date().getFullYear()} Sales Robots s.r.o.</p>
+      <p>© {new Date().getFullYear()} Ing. Petr Kubíček</p>
     </div></footer>
     <MeasurementScripts />
   </body></html>

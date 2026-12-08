@@ -12,7 +12,7 @@ export async function generateMetadata({
   return {
     title: cs ? 'O nás — AI prodejní systémy na míru' : 'About SalesAgent — Outsourced B2B Sales for the Czech Market',
     description: cs
-      ? 'Sales Robots s.r.o. staví AI prodejní systémy na míru. SalesAgent.cz složí scrapery, obohacení dat, e-mail a LinkedIn outreach a napojení na CRM do systému, který vám předáme do vlastnictví.'
+      ? 'SalesAgent.cz staví AI prodejní systémy na míru. SalesAgent.cz složí scrapery, obohacení dat, e-mail a LinkedIn outreach a napojení na CRM do systému, který vám předáme do vlastnictví.'
       : 'Prague-based outsourced B2B sales team for companies entering the Czech and Slovak market: outreach in your name, first meetings booked.',
     alternates: {
       canonical: `https://salesagent.cz/${locale}/about`,
@@ -114,8 +114,8 @@ export default async function AboutPage({
           </h2>
           <p style={{ fontSize: '16px', color: 'var(--text-muted)', lineHeight: '1.7', marginBottom: '20px' }}>
             {cs
-              ? 'Provozujeme dvě vzájemně se doplňující služby pod firmou Sales Robots s.r.o.:'
-              : 'We operate two complementary services under Sales Robots s.r.o.:'}
+              ? 'Propojujeme vzájemně se doplňující služby pro B2B obchod:'
+              : 'We connect complementary services for B2B sales:'}
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <div style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
@@ -155,9 +155,9 @@ export default async function AboutPage({
             {cs ? 'Firemní údaje' : 'Company details'}
           </h2>
           <div style={{ fontSize: '15px', color: 'var(--text-muted)', lineHeight: '1.8' }}>
-            <p style={{ margin: '0 0 4px' }}><strong style={{ color: 'var(--text)' }}>Sales Robots s.r.o.</strong></p>
-            <p style={{ margin: '0 0 4px' }}>IČO: 09586563</p>
-            <p style={{ margin: '0 0 4px' }}>Generála Šišky 2082/26, Praha – Modřany</p>
+            <p style={{ margin: '0 0 4px' }}><strong style={{ color: 'var(--text)' }}>Ing. Petr Kubíček</strong></p>
+            <p style={{ margin: '0 0 4px' }}>IČO: 74388738</p>
+            <p style={{ margin: '0 0 4px' }}>Generála Šišky 2082/26, 143 00 Praha</p>
             <p style={{ margin: '0 0 4px' }}>
               <a href="mailto:info@salesagent.cz" style={{ color: 'var(--accent)', textDecoration: 'none' }}>info@salesagent.cz</a>
               {' · '}

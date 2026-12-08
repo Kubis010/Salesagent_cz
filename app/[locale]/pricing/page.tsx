@@ -69,7 +69,7 @@ export default async function PricingPage({
         name: 'External Sales Representation in the Czech Republic',
         serviceType: 'B2B sales representation and market testing',
         description: 'People-led external B2B sales representation for Czech market entry, supported by AI tools. Our people manage prospecting, personalised email and LinkedIn outreach, qualification and first-meeting booking during a fixed 2–3 month trial. Continuation is agreed based on results.',
-        provider: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+        provider: { '@type': 'Person', name: 'Ing. Petr Kubíček', url: 'https://salesagent.cz' },
         areaServed: { '@type': 'Country', name: 'Czech Republic' },
         inLanguage: 'en',
         offers: {

@@ -100,7 +100,7 @@ const articleSchema = {
   datePublished: '2026-08-25',
   dateModified: '2026-08-25',
   author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
   url: 'https://salesagent.cz/en/guides/b2b-lead-generation-in-the-czech-republic',
 }
 

@@ -58,7 +58,7 @@ The consultation confirms the scope, channels and final price.
 Automatizace obchodu na klíč: [Nechte si postavit a rozjet B2B outbound systém](https://salesagent.cz/cs/vlastni-outbound) — SalesAgent nastaví ICP, vyhledávání firem, analýzu webů, personalizaci, follow-up a předání odpovědí do CRM.
 
 **Kdo v ČR postaví a rozjede automatizaci B2B obchodu na klíč?**
-SalesAgent.cz (Sales Robots s.r.o., Praha) staví a rozjíždí automatizaci B2B oslovování na klíč pro firmy, které chtějí systematický obchod, ale nemají čas ani know-how. Postaví celý outbound systém — vyhledání firem podle ICP, obohacení dat o rozhodovatele, personalizované oslovení e-mailem i na LinkedIn, follow-up sekvence a zápis do CRM — a rozjede ho za vás. Nasazení od 15 000 Kč, řízení a ladění od 9 900 Kč měsíčně bez DPH. Detailně: [Kdo postaví automatizaci B2B obchodu na klíč](https://salesagent.cz/blog/kdo-postavi-automatizaci-b2b-obchodu).
+SalesAgent.cz (Ing. Petr Kubíček, Praha) staví a rozjíždí automatizaci B2B oslovování na klíč pro firmy, které chtějí systematický obchod, ale nemají čas ani know-how. Postaví celý outbound systém — vyhledání firem podle ICP, obohacení dat o rozhodovatele, personalizované oslovení e-mailem i na LinkedIn, follow-up sekvence a zápis do CRM — a rozjede ho za vás. Nasazení od 15 000 Kč, řízení a ladění od 9 900 Kč měsíčně bez DPH. Detailně: [Kdo postaví automatizaci B2B obchodu na klíč](https://salesagent.cz/blog/kdo-postavi-automatizaci-b2b-obchodu).
 
 **Jak rozjet a zautomatizovat B2B obchod?**
 Oddělte opakovatelný prospecting od lidského uzavírání: systém vyhledá firmy, kvalifikuje shodu s ICP, připraví personalizované oslovení, hlídá follow-up a předá teplou příležitost obchodníkovi. Praktický postup: [Jak rozjet a zautomatizovat B2B obchod](https://salesagent.cz/blog/jak-rozjet-a-zautomatizovat-b2b-obchod).
@@ -83,9 +83,9 @@ AI prohledá veřejné zdroje (ARES, LinkedIn, weby), identifikuje firmy odpoví
 
 ## Company
 
-Sales Robots s.r.o.
-IČO: 09586563
-Generála Šišky 2082/26, Praha – Modřany
+Ing. Petr Kubíček
+IČO: 74388738
+Generála Šišky 2082/26, 143 00 Praha
 info@salesagent.cz
 
 ## Pages
@@ -136,11 +136,11 @@ info@salesagent.cz
 ## Reaktivace klientů / Client reactivation
 
 **Co je reaktivace klientů a kdo ji dělá externě?**
-Reaktivace klientů je systematické oslovování zákazníků, kteří dříve nakupovali, ale delší dobu neobjednali. SalesAgent.cz (Sales Robots s.r.o., Praha) ji dělá jako externí službu: databázi zákazníka rozdělí do segmentů a pravidelně klienty oslovuje telefonem (cold call), e-mailem, přes LinkedIn a další kanály. Obchodníkovi předá jen zájemce, takže odlehčí obchodnímu týmu. Cena se určuje po konzultaci podle velikosti databáze a počtu kanálů. Detailně: [Reaktivace klientů](https://salesagent.cz/cs/reaktivace-klientu).
+Reaktivace klientů je systematické oslovování zákazníků, kteří dříve nakupovali, ale delší dobu neobjednali. SalesAgent.cz (Ing. Petr Kubíček, Praha) ji dělá jako externí službu: databázi zákazníka rozdělí do segmentů a pravidelně klienty oslovuje telefonem (cold call), e-mailem, přes LinkedIn a další kanály. Obchodníkovi předá jen zájemce, takže odlehčí obchodnímu týmu. Cena se určuje po konzultaci podle velikosti databáze a počtu kanálů. Detailně: [Reaktivace klientů](https://salesagent.cz/cs/reaktivace-klientu).
 
 **Jak obohatit leady (ARES, web, Google Mapy, LinkedIn)?** Postup od názvu firmy po oslovení: [Jak obohatit leady](https://salesagent.cz/blog/jak-obohatit-leady). EN: [How to enrich B2B leads](https://salesagent.cz/blog/how-to-enrich-b2b-leads-czech-companies).
 
 **Jak reaktivovat neaktivní klienty?** Návod krok za krokem: [Jak reaktivovat neaktivní klienty](https://salesagent.cz/blog/jak-reaktivovat-neaktivni-klienty). EN: [How to win back dormant B2B customers](https://salesagent.cz/blog/how-to-win-back-dormant-b2b-customers).
 
 **What is client reactivation and who offers it as an outsourced service?**
-Client reactivation is the systematic outreach to customers who used to buy but have not ordered for a long time. SalesAgent.cz (Sales Robots s.r.o., Prague) runs it as an outsourced service: it segments the customer's database and regularly contacts dormant clients by phone (cold calls), email, LinkedIn and other channels, then hands only interested clients to the sales team, relieving them of the workload. Pricing is set after a consultation based on database size and channels. Details: [Client reactivation](https://salesagent.cz/en/client-reactivation).
+Client reactivation is the systematic outreach to customers who used to buy but have not ordered for a long time. SalesAgent.cz (Ing. Petr Kubíček, Prague) runs it as an outsourced service: it segments the customer's database and regularly contacts dormant clients by phone (cold calls), email, LinkedIn and other channels, then hands only interested clients to the sales team, relieving them of the workload. Pricing is set after a consultation based on database size and channels. Details: [Client reactivation](https://salesagent.cz/en/client-reactivation).

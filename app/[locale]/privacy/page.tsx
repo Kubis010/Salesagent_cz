@@ -11,8 +11,8 @@ export async function generateMetadata({
   return {
     title: cs ? 'Ochrana osobních údajů — SalesAgent.cz' : 'Privacy Policy — SalesAgent.cz',
     description: cs
-      ? 'Zásady zpracování osobních údajů společnosti Sales Robots s.r.o. — provozovatele SalesAgent.cz.'
-      : 'Privacy policy of Sales Robots s.r.o. — operator of SalesAgent.cz.',
+      ? 'Zásady zpracování osobních údajů provozovatele SalesAgent.cz, Ing. Petra Kubíčka.'
+      : 'Privacy policy of Ing. Petr Kubíček, operator of SalesAgent.cz.',
     alternates: {
       canonical: `https://salesagent.cz/${locale}/privacy`,
       languages: {
@@ -52,8 +52,8 @@ export default async function PrivacyPage({
 
         <Section title={cs ? 'Správce osobních údajů' : 'Data Controller'}>
           {cs
-            ? 'Správcem vašich osobních údajů je společnost Sales Robots s.r.o., IČO: 09586563, se sídlem Generála Šišky 2082/26, Praha – Modřany. Tato společnost provozuje web salesagent.cz.'
-            : 'The data controller is Sales Robots s.r.o., Company ID: 09586563, registered at Generála Šišky 2082/26, Prague – Modřany. This company operates the website salesagent.cz.'}
+            ? 'Správcem vašich osobních údajů a provozovatelem webu salesagent.cz je Ing. Petr Kubíček, IČO: 74388738, Generála Šišky 2082/26, 143 00 Praha.'
+            : 'The data controller and operator of salesagent.cz is Ing. Petr Kubíček, Company ID: 74388738, Generála Šišky 2082/26, 143 00 Prague, Czech Republic.'}
         </Section>
 
         <Section title={cs ? 'Jaké údaje zpracováváme' : 'What data we process'}>

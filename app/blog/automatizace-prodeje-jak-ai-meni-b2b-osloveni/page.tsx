@@ -45,7 +45,7 @@ const articleSchema = {
   image: 'https://salesagent.cz/blog/arrows.jpg',
   inLanguage: 'cs',
   author: { '@type': 'Person', name: 'Peter Kubiš' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://salesagent.cz/blog/automatizace-prodeje-jak-ai-meni-b2b-osloveni' },
   datePublished: '2025-02-05',
   dateModified: '2026-09-10',

@@ -50,12 +50,11 @@ const structuredData = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'Organization', '@id': 'https://salesagent.cz/#organization', name: 'Sales Robots s.r.o.',
+      '@type': 'Organization', '@id': 'https://salesagent.cz/#organization', name: 'SalesAgent.cz',
       url: 'https://salesagent.cz', logo: { '@type': 'ImageObject', url: 'https://salesagent.cz/logo.svg' },
       description: 'Lokalne wsparcie sprzedaży B2B i wejścia zagranicznych firm na rynek czeski.',
-      email: 'info@salesagent.cz', telephone: '+420777591503', identifier: '09586563',
-      address: { '@type': 'PostalAddress', streetAddress: 'Generála Šišky 2082/26', addressLocality: 'Praha – Modřany', addressCountry: 'CZ' },
-      sameAs: ['https://salesrobots.cz'],
+      email: 'info@salesagent.cz', telephone: '+420777591503', owner: { '@type': 'Person', name: 'Ing. Petr Kubíček', identifier: '74388738' },
+      address: { '@type': 'PostalAddress', streetAddress: 'Generála Šišky 2082/26', addressLocality: 'Praha', postalCode: '143 00', addressCountry: 'CZ' },
     },
     {
       '@type': 'Article', '@id': `${marketEntryLanguages.pl}#article`, headline, description,
@@ -99,7 +98,7 @@ export default function PolishMarketEntry() {
       <div className="de-byline">Autor: <a href="/en/about" hrefLang="en">SalesAgent.cz</a> · Aktualizacja: <time dateTime={reviewed}>19.11.2026</time></div>
       <section className="de-answer" aria-labelledby="pl-quick-title"><h2 id="pl-quick-title">Na czym polega wejście na rynek czeski B2B?</h2><p id="pl-quick-answer">{summary}</p></section>
       <section aria-labelledby="pl-about"><p className="de-eyebrow">Lokalny partner do rozwoju sprzedaży</p><h2 id="pl-about">Wsparcie sprzedaży w Czechach, dopasowane do Państwa firmy.</h2>
-        <p>SalesAgent to usługa Sales Robots s.r.o., firmy z siedzibą w Pradze. Pomagamy zagranicznym przedsiębiorstwom B2B wybierać odpowiednich klientów, przygotowywać ofertę zrozumiałą na czeskim rynku i organizować dalszy proces kontaktu.</p>
+        <p>SalesAgent to usługa prowadzona przez Ing. Petra Kubíčka z siedzibą w Pradze. Pomagamy zagranicznym przedsiębiorstwom B2B wybierać odpowiednich klientów, przygotowywać ofertę zrozumiałą na czeskim rynku i organizować dalszy proces kontaktu.</p>
         <p>Pracę prowadzą ludzie, a własne narzędzia, w tym Salesbot, wspierają badanie firm, przygotowanie komunikacji i ewidencję kolejnych kroków. Oprogramowanie nie zastępuje sprawdzenia informacji ani uzgodnienia działań z klientem.</p>
         <p>Przed startem ustalamy, kto kontaktuje się z firmami, odpowiada na pytania, organizuje spotkania i prowadzi negocjacje. Dalszy udział w rozmowach i obsłudze uzgadniamy indywidualnie. Szczegóły zakresu opisuje również <a href="/en/sales-representation-czech-republic" hrefLang="en">angielska strona naszej reprezentacji handlowej</a>.</p>
       </section>

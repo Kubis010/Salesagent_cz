@@ -51,12 +51,11 @@ const structuredData = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'Organization', '@id': 'https://salesagent.cz/#organization', name: 'Sales Robots s.r.o.',
+      '@type': 'Organization', '@id': 'https://salesagent.cz/#organization', name: 'SalesAgent.cz',
       url: 'https://salesagent.cz', logo: { '@type': 'ImageObject', url: 'https://salesagent.cz/logo.svg' },
-      email: 'info@salesagent.cz', telephone: '+420777591503', identifier: '09586563',
+      email: 'info@salesagent.cz', telephone: '+420777591503', owner: { '@type': 'Person', name: 'Ing. Petr Kubíček', identifier: '74388738' },
       description: 'Lokale B2B-Vertriebsbegleitung und Markteintritt in Tschechien für ausländische Unternehmen.',
-      address: { '@type': 'PostalAddress', streetAddress: 'Generála Šišky 2082/26', addressLocality: 'Praha – Modřany', addressCountry: 'CZ' },
-      sameAs: ['https://salesrobots.cz'],
+      address: { '@type': 'PostalAddress', streetAddress: 'Generála Šišky 2082/26', addressLocality: 'Praha', postalCode: '143 00', addressCountry: 'CZ' },
     },
     {
       '@type': 'Article', '@id': `${marketEntryLanguages.de}#article`, headline, description,
@@ -113,7 +112,7 @@ export default function GermanMarketEntry() {
       <section aria-labelledby="de-about">
         <p className="de-eyebrow">Ihr Ansprechpartner vor Ort</p>
         <h2 id="de-about">Vertrieb in Tschechien aufbauen – mit lokaler Begleitung.</h2>
-        <p>SalesAgent ist ein Angebot von Sales Robots s.r.o., einem Unternehmen mit Sitz in Prag. Wir unterstützen ausländische B2B-Unternehmen dabei, passende Firmen in Tschechien zu recherchieren, ihr Angebot lokal verständlich zu machen und Geschäftsgespräche vorzubereiten.</p>
+        <p>SalesAgent ist ein Angebot von Ing. Petr Kubíček mit Sitz in Prag. Wir unterstützen ausländische B2B-Unternehmen dabei, passende Firmen in Tschechien zu recherchieren, ihr Angebot lokal verständlich zu machen und Geschäftsgespräche vorzubereiten.</p>
         <p>Unsere Arbeit wird von Menschen geführt und durch eigene Werkzeuge wie Salesbot unterstützt: für Recherche, Vorbereitung der Ansprache und die Organisation von Kontakten und nächsten Schritten. Der Einsatz von Software ersetzt weder die fachliche Prüfung noch die persönliche Abstimmung mit Ihnen.</p>
         <p>Vor Beginn vereinbaren wir, wer Unternehmen anspricht, Antworten bearbeitet und Termine führt. Eine Begleitung bei Verhandlungen und weitere Aufgaben sind Teil einer gesondert abgestimmten Verantwortung. Sie können die <a href="/en/sales-representation-czech-republic" hrefLang="en">Leistungen unserer Vertriebsvertretung auf Englisch</a> nachlesen.</p>
       </section>

@@ -24,7 +24,7 @@ const faqs = [
   { q: 'Co dělat, když volaný řekne, ať už nevolám?', a: 'Hovor slušně ukončete, odmítnutí bez odkladu zaznamenejte a kontakt z dalších marketingových hovorů vyřaďte. Zkontrolujte také, že se nevrátí při dalším importu.' },
 ]
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: heading, description, datePublished: date, dateModified: date, inLanguage: 'cs', author: { '@type': 'Person', name: 'Peter Kubiš' }, publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' }, mainEntityOfPage: { '@type': 'WebPage', '@id': url }, image: 'https://salesagent.cz/blog/laptop-phone.jpg' },
+  { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: heading, description, datePublished: date, dateModified: date, inLanguage: 'cs', author: { '@type': 'Person', name: 'Peter Kubiš' }, publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' }, mainEntityOfPage: { '@type': 'WebPage', '@id': url }, image: 'https://salesagent.cz/blog/laptop-phone.jpg' },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Blog', item: 'https://salesagent.cz/blog' }, { '@type': 'ListItem', position: 2, name: heading, item: url }] },
 ]

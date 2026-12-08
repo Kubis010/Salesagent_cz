@@ -100,7 +100,7 @@ const articleSchema = {
   datePublished: '2026-08-31',
   dateModified: '2026-08-31',
   author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
   url: 'https://salesagent.cz/en/guides/expand-b2b-sales-to-czech-republic',
 }
 

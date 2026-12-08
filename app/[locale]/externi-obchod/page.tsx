@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function ExternalSalesPage({ params }: { params: Promise<{ locale: string }> }) {
   if ((await params).locale !== 'cs') notFound()
   const schema = [
-    { '@context': 'https://schema.org', '@type': 'Service', name: title, description, url, inLanguage: 'cs', serviceType: 'Externí B2B obchod a obchodní zastoupení', provider: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' }, offers: { '@type': 'Offer', url, description: 'Cena dle domluvy podle kapacity a rozsahu zastoupení. Nabídkové ceny jsou bez DPH.' } },
+    { '@context': 'https://schema.org', '@type': 'Service', name: title, description, url, inLanguage: 'cs', serviceType: 'Externí B2B obchod a obchodní zastoupení', provider: { '@type': 'Person', name: 'Ing. Petr Kubíček', url: 'https://salesagent.cz' }, offers: { '@type': 'Offer', url, description: 'Cena dle domluvy podle kapacity a rozsahu zastoupení. Nabídkové ceny jsou bez DPH.' } },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ]
   return (

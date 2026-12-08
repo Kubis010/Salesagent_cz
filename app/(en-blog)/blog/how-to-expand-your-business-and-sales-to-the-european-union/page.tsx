@@ -44,7 +44,7 @@ const articleSchema = {
   author: { '@type': 'Person', name: 'Peter Kubiš' },
   publisher: {
     '@type': 'Organization',
-    name: 'Sales Robots s.r.o.',
+    name: 'SalesAgent.cz',
     url: 'https://salesagent.cz',
     logo: {
       '@type': 'ImageObject',

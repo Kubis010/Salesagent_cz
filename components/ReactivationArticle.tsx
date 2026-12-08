@@ -748,7 +748,7 @@ export default function ReactivationArticle({ loc }: { loc: Loc }) {
     dateModified: DATE_ISO,
     inLanguage: c.inLanguage,
     author: { '@type': 'Person', name: 'Peter Kubiš' },
-    publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: ORIGIN, logo: { '@type': 'ImageObject', url: `${ORIGIN}/logo.svg` } },
+    publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: ORIGIN, logo: { '@type': 'ImageObject', url: `${ORIGIN}/logo.svg` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   }
   const faqSchema = {

@@ -102,7 +102,7 @@ const articleSchema = {
   datePublished: '2026-09-10',
   dateModified: '2026-09-10',
   author: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
-  publisher: { '@type': 'Organization', name: 'Sales Robots s.r.o.', url: 'https://salesagent.cz' },
+  publisher: { '@type': 'Organization', name: 'SalesAgent.cz', url: 'https://salesagent.cz' },
   url: 'https://salesagent.cz/en/guides/b2b-market-research-agency-czech-republic',
 }
 
