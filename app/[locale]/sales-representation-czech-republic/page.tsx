@@ -138,7 +138,7 @@ export default async function SalesRepCzPage({
             )}
             <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a
-                href="https://outlook.office.com/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz/meetingtype/jwdxCRPBn0CvHccZ7eLwAg2?anonymous&ismsaljsauthenabled&ep=mLinkFromTile"
+                href="https://bookings.cloud.microsoft/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz?anonymous&ismsaljsauthenabled&ep=plink"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -428,7 +428,7 @@ export default async function SalesRepCzPage({
                 If you&apos;re using corporate or secretarial services to establish your Czech entity, the next step is local sales. We help you research the market, reach relevant companies and arrange first meetings without hiring a local representative.
               </p>
               <a
-                href="https://outlook.office.com/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz/meetingtype/jwdxCRPBn0CvHccZ7eLwAg2?anonymous&ismsaljsauthenabled&ep=mLinkFromTile"
+                href="https://bookings.cloud.microsoft/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz?anonymous&ismsaljsauthenabled&ep=plink"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: 'var(--accent)', fontWeight: 600, fontSize: '15px', textDecoration: 'none' }}
@@ -449,7 +449,7 @@ export default async function SalesRepCzPage({
                 : 'In a first call we\'ll discuss your product, your ideal Czech customer, and what realistic results look like in the first months.'}
             </p>
             <a
-              href="https://outlook.office.com/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz/meetingtype/jwdxCRPBn0CvHccZ7eLwAg2?anonymous&ismsaljsauthenabled&ep=mLinkFromTile"
+              href="https://bookings.cloud.microsoft/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz?anonymous&ismsaljsauthenabled&ep=plink"
               target="_blank"
               rel="noopener noreferrer"
               style={{

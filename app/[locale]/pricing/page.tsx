@@ -270,7 +270,7 @@ export default async function PricingPage({
               </ul>
 
               <a
-                href="https://outlook.office.com/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz/meetingtype/jwdxCRPBn0CvHccZ7eLwAg2?anonymous&ismsaljsauthenabled&ep=mLinkFromTile"
+                href="https://bookings.cloud.microsoft/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz?anonymous&ismsaljsauthenabled&ep=plink"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

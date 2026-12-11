@@ -194,7 +194,7 @@
       try {
         var destination = new URL(href, location.href);
         if (destination.origin === location.origin && /^\/(cs|en)\/contact\/?$/.test(destination.pathname)) type = "contact_page";
-        else if (destination.hostname === "outlook.office.com" && destination.pathname.startsWith("/bookwithme/")) type = "booking";
+        else if (["outlook.office.com", "bookings.cloud.microsoft"].includes(destination.hostname) && destination.pathname.startsWith("/bookwithme/")) type = "booking";
       } catch (_) {}
     }
     if (type) {

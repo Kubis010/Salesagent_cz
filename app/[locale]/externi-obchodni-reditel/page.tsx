@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation'
 import styles from './page.module.css'
 
 const canonical = 'https://salesagent.cz/cs/externi-obchodni-reditel'
-const booking = 'https://outlook.office.com/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz/meetingtype/jwdxCRPBn0CvHccZ7eLwAg2?anonymous&ismsaljsauthenabled&ep=mLinkFromTile'
+const booking = 'https://bookings.cloud.microsoft/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz?anonymous&ismsaljsauthenabled&ep=plink'
 
 export const metadata: Metadata = {
   title: 'Externí obchodní ředitel | Interim a fractional vedení obchodu',

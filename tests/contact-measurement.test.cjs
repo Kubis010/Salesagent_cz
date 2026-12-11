@@ -62,6 +62,15 @@ test('contact clicks follow current SPA page and do not duplicate paid landing c
   assert.equal(events(x).length, 1)
 })
 
+test('new Microsoft Bookings link is counted as a booking only with consent', () => {
+  for (const consent of [true, false]) {
+    const x = browser({ consent })
+    x.click('https://bookings.cloud.microsoft/bookwithme/user/example?anonymous&ep=plink')
+    assert.equal(events(x).length, consent ? 1 : 0)
+    if (consent) assert.equal(events(x)[0][2].link_type, 'booking')
+  }
+})
+
 test('without analytics consent no Google script, event or attribution cookie is created', () => {
   const x = browser({ consent: false })
   x.click('/cs/contact')

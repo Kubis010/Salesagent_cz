@@ -83,7 +83,7 @@ export default function LandingExperience() {
       const header = Boolean(anchor.closest('header'))
       const footer = Boolean(anchor.closest('footer'))
       const isConsultation = anchor.hasAttribute('data-consultation')
-        || ((header || footer) && (/outlook\.office\.com\/book/.test(anchor.href) || anchor.pathname === '/cs/contact'))
+        || ((header || footer) && (/^https:\/\/(?:outlook\.office\.com|bookings\.cloud\.microsoft)\/bookwithme\//.test(anchor.href) || anchor.pathname === '/cs/contact'))
       if (isConsultation) {
         event.preventDefault()
         setFormType('consultation')

@@ -269,7 +269,7 @@ export default function Page() {
               SalesAgent.cz combines AI-driven B2B outreach with local sales expertise. We find Czech companies that match your ICP, reach out in Czech with personalized messages, and hand you qualified conversations — without the overhead of a full-time hire.
             </p>
             <a
-              href="https://outlook.office.com/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz/meetingtype/jwdxCRPBn0CvHccZ7eLwAg2?anonymous&ismsaljsauthenabled&ep=mLinkFromTile"
+              href="https://bookings.cloud.microsoft/bookwithme/user/480895b1333541dc94be634dd588fada@salesagent.cz?anonymous&ismsaljsauthenabled&ep=plink"
               target="_blank"
               rel="noopener noreferrer"
               style={{
