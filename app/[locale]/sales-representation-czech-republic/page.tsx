@@ -97,6 +97,17 @@ export default async function SalesRepCzPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      {!isCs && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          '@id': 'https://salesagent.cz/en/sales-representation-czech-republic#webpage',
+          url: 'https://salesagent.cz/en/sales-representation-czech-republic',
+          name: 'Sales Representation & Market Entry Services in the Czech Republic',
+          inLanguage: 'en',
+          author: { '@type': 'Person', name: 'Ing. Petr Kubíček' },
+        }) }} />
+      )}
       {/* Full-width hero */}
       <div style={{ paddingTop: '64px', marginBottom: '0' }}>
         <div style={{ position: 'relative', width: '100%', height: '420px', overflow: 'hidden' }}>
@@ -131,7 +142,7 @@ export default async function SalesRepCzPage({
             </p>
             {!isCs && (
               <p style={{ fontSize: '0.95rem', color: 'var(--text-muted)', margin: '-20px auto 32px', maxWidth: '640px' }}>
-                New to the market? <Link href="/en/guides/czech-market-entry-for-b2b-companies" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Read the full Czech market entry playbook</Link> first.
+                New to the market? <Link href="/en/guides/czech-market-entry-for-b2b-companies" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>How to enter the Czech market (guide)</Link> first.
                 {' '}<a href="/de/markteintritt-tschechien" hrefLang="de" lang="de" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Deutsch</a>
                 {' · '}<a href="/pl/wejscie-na-rynek-czeski" hrefLang="pl" lang="pl" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Polski</a>
               </p>
@@ -470,30 +481,33 @@ export default async function SalesRepCzPage({
             </p>
           </section>
 
+          {!isCs && (
+            <section aria-labelledby="your-local-contact" style={{ marginTop: '56px', padding: '28px', background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '14px' }}>
+              <h2 id="your-local-contact" style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: '24px', marginBottom: '18px' }}>Who you will work with</h2>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px', alignItems: 'center' }}>
+                <Image src="/petr-kubicek.jpg" alt="Ing. Petr Kubíček" width={96} height={96} style={{ width: '96px', height: '96px', objectFit: 'cover', borderRadius: '50%' }} />
+                <div style={{ flex: '1 1 260px', lineHeight: 1.7 }}>
+                  <p style={{ margin: '0 0 8px', color: 'var(--text)' }}><strong>Ing. Petr Kubíček</strong> · Sales representation and market entry</p>
+                  <p style={{ margin: '0 0 8px', color: 'var(--text-muted)' }}>Petr has more than 20 years of B2B sales experience in the Czech market. SalesAgent supports outreach in Czech, Slovak and English.</p>
+                  <p style={{ margin: 0 }}><a href="mailto:info@salesagent.cz" style={{ color: 'var(--accent)' }}>info@salesagent.cz</a> · <a href="tel:+420777591503" style={{ color: 'var(--accent)' }}>+420 777 591 503</a></p>
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Blog links */}
           <div style={{ marginTop: '60px', textAlign: 'center', display: 'flex', flexDirection: 'column', gap: '12px' }}>
-            <Link
-              href={isCs ? '/blog/co-je-externi-obchod' : '/en/guides/czech-market-entry-for-b2b-companies'}
-              style={{ fontSize: '14px', color: 'var(--text-muted)', textDecoration: 'none' }}
-            >
-              {isCs
-                ? '→ Přečtěte si, co dělá externí obchodník a kdy se vyplatí'
-                : '→ Guide: Czech market entry for B2B companies — a practical playbook'}
-            </Link>
+            {isCs && (
+              <Link href="/blog/co-je-externi-obchod" style={{ fontSize: '14px', color: 'var(--text-muted)', textDecoration: 'none' }}>
+                → Přečtěte si, co dělá externí obchodník a kdy se vyplatí
+              </Link>
+            )}
             {!isCs && (
               <Link
                 href="/blog/european-sales-expansion"
                 style={{ fontSize: '14px', color: 'var(--text-muted)', textDecoration: 'none' }}
               >
                 → European sales expansion: how we run it for you across CZ, SK, PL and DACH
-              </Link>
-            )}
-            {!isCs && (
-              <Link
-                href="/en/guides/czech-market-entry-for-b2b-companies"
-                style={{ fontSize: '14px', color: 'var(--text-muted)', textDecoration: 'none' }}
-              >
-                → Guide: Czech market entry for B2B companies — a practical playbook
               </Link>
             )}
           </div>

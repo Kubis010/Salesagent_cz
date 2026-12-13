@@ -115,6 +115,7 @@ export default async function PricingPage({
           <p style={{ fontSize: '14px', color: 'var(--text-muted)', marginTop: '16px' }}>
             {cs ? 'Všechny ceny jsou bez DPH.' : 'All prices exclude VAT.'}
           </p>
+          {!cs && <p style={{ fontSize: '14px', marginTop: '12px' }}><Link href="/en/sales-representation-czech-republic" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Czech market entry services</Link></p>}
         </div>
 
         {/* Setup fee note */}

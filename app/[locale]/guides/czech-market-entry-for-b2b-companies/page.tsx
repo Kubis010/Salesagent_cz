@@ -14,7 +14,7 @@ export async function generateMetadata({
     return { robots: { index: false, follow: true } }
   }
   return {
-    title: 'Czech Market Entry for B2B Companies: A Practical Playbook',
+    title: 'How to Enter the Czech Market: B2B Guide (2026)',
     description:
       'Czech B2B market entry: hire sales vs. open a Czech entity, compare costs and risks, validate demand and find your first customers.',
     keywords: [
@@ -34,7 +34,7 @@ export async function generateMetadata({
       locale: 'en_US',
       url: 'https://salesagent.cz/en/guides/czech-market-entry-for-b2b-companies',
       siteName: 'SalesAgent.cz',
-      title: 'Czech Market Entry for B2B Companies: A Practical Playbook',
+      title: 'How to Enter the Czech Market: B2B Guide (2026)',
       description: 'Czech B2B market entry: hire sales vs. open a Czech entity, compare costs and risks, validate demand and find your first customers.',
       modifiedTime: '2026-11-27',
       images: [
@@ -133,7 +133,7 @@ const faqSchema = {
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Czech Market Entry for B2B Companies: A Practical Playbook',
+  headline: 'How to Enter the Czech Market: A Practical Guide for B2B Companies',
   description:
     'Czech B2B market entry: hire sales vs. open a Czech entity, compare costs and risks, validate demand and find your first customers.',
   image: 'https://salesagent.cz/guides/czech-market-entry-guide.jpg',
@@ -226,11 +226,15 @@ export default async function GuideCzechMarketEntry({
             lineHeight: 1.2,
             marginBottom: '24px',
           }}>
-            Czech Market Entry for B2B Companies: A Practical Playbook
+            How to Enter the Czech Market: A Practical Guide for B2B Companies
           </h1>
 
           <p style={{ fontSize: '17px', lineHeight: 1.75, color: 'var(--text)', marginBottom: '24px' }}>
             <strong>How do you enter the Czech market?</strong> You can sell cross-border from your existing company, work with a local sales agent or distributor, register a branch (<em>odštěpný závod</em>), or form a Czech subsidiary, usually an s.r.o. You do not need a Czech company simply to start approaching Czech buyers. Choose your operating structure with regard to demand and the legal and tax requirements of your activity.
+          </p>
+
+          <p style={{ fontSize: '15px', lineHeight: 1.6, marginBottom: '24px' }}>
+            Need a local team? Explore our <Link href="/en/sales-representation-czech-republic" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Czech market entry services</Link>.
           </p>
 
           {/* AI-citeable answer */}

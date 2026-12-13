@@ -44,7 +44,7 @@ export default async function EnglishBlogIndex({ params }: { params: Promise<{ l
       </h1>
       <p style={{ fontSize: '15px', color: 'var(--text-muted)', lineHeight: 1.6, marginBottom: '40px' }}>
         Practical articles for companies selling into the Czech Republic and Slovakia. Start with the{' '}
-        <Link href="/en/guides/czech-market-entry-for-b2b-companies" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Czech market entry playbook</Link>.
+        <Link href="/en/guides/czech-market-entry-for-b2b-companies" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Czech market entry playbook</Link>. For hands-on support, see our <Link href="/en/sales-representation-czech-republic" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Czech market entry services</Link>.
       </p>
 
       <style>{`
