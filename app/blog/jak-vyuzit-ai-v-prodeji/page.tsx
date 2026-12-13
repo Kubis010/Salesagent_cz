@@ -151,6 +151,9 @@ export default function JakVyuzitAiVProdejiPage() {
             <p className="text-gray-300 leading-relaxed mb-6">
               Nejjednodušší start je vybrat jeden konkrétní problém a řešit ho AI. Pokud trávíte nejvíc času hledáním kontaktů — začněte prospektingem. Pokud problémem je nízká odpovídavost na oslovení — začněte personalizací zpráv. Nesnažte se nasadit AI do celého procesu najednou.
             </p>
+            <p className="text-gray-300 leading-relaxed mb-6">
+              Chcete získat seznam firem, které odpovídají vašemu ideálnímu zákazníkovi? Podívejte se, jak pro firmy zajišťujeme <Link href="/cs/b2b-lead-generation" className="text-purple-400 hover:text-purple-300 underline">generování B2B leadů</Link>.
+            </p>
 
             <ul className="list-none space-y-3 mb-8">
               {[

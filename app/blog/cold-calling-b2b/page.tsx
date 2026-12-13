@@ -40,6 +40,7 @@ export default function ColdCallingArticle() {
       <p style={{ color: 'var(--text-muted)', fontSize: '13px', marginBottom: '36px' }}>27. listopadu 2026 · Peter Kubiš</p>
       <div className="cold-article">
         <p><strong>Cold calling je telefonát člověku nebo firmě, se kterou ještě nemáte vztah, s cílem nabídnout produkt nebo domluvit schůzku.</strong> V B2B má smysl připravit úzký seznam firem, jasný důvod hovoru a předem ověřit, zda na dané číslo smíte volat.</p>
+        <p><a href="#vzor-prvniho-b2b-telefonatu">Přejít na vzor prvního B2B telefonátu ↓</a></p>
 
         <h2>Nejdřív zákon: komu smíte volat</h2>
         <p>Podle společného <a href={ctu}>výkladového stanoviska ČTÚ, ÚOOÚ a MPO</a> můžete za určitých podmínek zavolat s obchodní nabídkou na číslo, které firma sama uvedla na svém webu. Ověřte, že k tomu číslo slouží, u kontaktu není uveden nesouhlas s marketingem a dodržíte ostatní předpisy. Například linka určená jen pro zákaznickou podporu není vhodný cíl pro obchodní nabídku. Pokud je u čísla uvedeno „Reklamace“, není to kontakt pro obchodní nabídky. Najděte ústřednu nebo obchodní oddělení.</p>
@@ -64,7 +65,7 @@ export default function ColdCallingArticle() {
         <h3>Co si připravit před vytočením</h3>
         <p>U každého záznamu si připravte název firmy, relevantní roli, zdroj a datum získání čísla. K tomu přidejte stručnou poznámku, proč by pro danou firmu mohlo být téma užitečné. Pokud zjistíte nesoulad mezi kontaktem a vaším záměrem, zastavte se a kontakt znovu prověřte. Po hovoru rozlišujte mezi zájmem o schůzku, žádostí o jiný čas a odmítnutím dalšího kontaktu. Díky tomu se kolegové nebudou opakovaně obracet na stejného člověka bez znalosti předchozího rozhovoru.</p>
 
-        <h2>Skript prvního hovoru: příklad pro dodavatele firemního školení</h2>
+        <h2 id="vzor-prvniho-b2b-telefonatu">Skript prvního hovoru: příklad pro dodavatele firemního školení</h2>
         <p>Následující dialog je vzor, který upravte podle skutečnosti. Než začnete, ověřte, že na konkrétní číslo smíte volat. Nevydávejte domněnky za fakta a text nečtěte jako nepřerušovaný monolog.</p>
         <div className="note">
           <p><strong>Obchodník:</strong> „Dobrý den, tady Jana Nováková ze společnosti Vzdělávání pro firmy. Mohu krátce říct, proč volám?“</p>
