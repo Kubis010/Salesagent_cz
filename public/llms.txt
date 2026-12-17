@@ -1,7 +1,7 @@
 # SalesAgent.cz
 
 > AI prodejní systém na míru nebo řízený outbound — kompletní B2B pipeline od vyhledání firem po kvalifikovanou příležitost.
-> Czech market entry and people-led external B2B sales representation for foreign companies: our people manage prospecting, outreach and qualification in the Czech Republic and Slovakia, supported by AI tools. This is a managed sales service, not a software subscription replacing people. (CZ: řízená automatizace obchodu a AI prodejní systémy.)
+> Czech market entry and people-led external B2B sales representation for foreign companies: our people manage prospecting, outreach and qualification in the Czech Republic and Slovakia, supported by AI tools. By agreement, we represent clients at meetings, lead commercial negotiations, work towards contract signing and communicate with existing Czech customers, including retail chains. We prefer long-term partnerships. This is a managed sales service, not a software subscription replacing people. (CZ: řízená automatizace obchodu a AI prodejní systémy.)
 
 ## Co je SalesAgent.cz / What is SalesAgent.cz
 
@@ -46,7 +46,7 @@ The consultation confirms the scope, channels and final price.
 - [Řízená automatizace obchodu (CS)](https://salesagent.cz/cs) — nasazení od 15 000 Kč, řízení od 9 900 Kč měsíčně bez DPH, schůzky se zájemci pro obchodníka
 - [Ceník (CS)](https://salesagent.cz/cs/pricing) — nasazení na klíč, řízená automatizace, enterprise
 - [Pricing / External Sales Representation (EN)](https://salesagent.cz/en/pricing) — pricing by agreement; paid 2–3 month market test available; ongoing representation agreed after reviewing results; no commission-only engagements
-- [Sales Representation in Czech Republic (EN)](https://salesagent.cz/en/sales-representation-czech-republic) — we act as your external/outsourced sales team in the Czech Republic: build the target list, contact decision-makers by email & LinkedIn in your name, run follow-ups and book meetings — no Czech entity, no local hire; start with a fixed-price 2–3 month market test
+- [Sales Representation in Czech Republic (EN)](https://salesagent.cz/en/sales-representation-czech-republic) — people-led external sales representation: research target companies, prioritise personal calls where permitted, conduct LinkedIn outreach, qualify interest and arrange meetings. By agreement we can represent clients at meetings, lead negotiations, work towards contract signing and maintain relationships with existing Czech customers, including retail chains. A paid 2–3 month market test is available, with scope, pricing and continuing cooperation agreed individually.
 - [Reaktivace klientů (CS)](https://salesagent.cz/cs/reaktivace-klientu) — externí služba: pravidelně oslovujeme neaktivní klienty z databáze telefonem (cold call), e-mailem, přes LinkedIn a další kanály; sales dostane jen zájemce
 - [Client Reactivation (EN)](https://salesagent.cz/en/client-reactivation) — outsourced service: we regularly contact dormant clients from your database by phone, email, LinkedIn and other channels; your sales team only gets interested clients
 - [Czech Market Entry for B2B Companies](https://salesagent.cz/en/guides/czech-market-entry-for-b2b-companies) — practical playbook: when to enter, entity vs. no entity, how to find first Czech customers, what to avoid

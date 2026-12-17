@@ -138,7 +138,7 @@ export default async function SalesRepCzPage({
             <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', maxWidth: '640px', margin: '0 auto 40px', lineHeight: 1.7 }}>
               {isCs
                 ? 'Nechcete najímat obchodníka na plný úvazek? SalesAgent funguje jako váš externí obchodní tým — vyhledá firmy, osloví je personalizovaným e-mailem i na LinkedIn a předá vám ty, kteří mají zájem o schůzku.'
-                : 'Your local sales partner in the Czech Republic and Slovakia: we research your market, find the right companies and open conversations in your name. We arrange first meetings and, by agreement, represent you at local negotiations and support commercial follow-up. Scope and pricing are agreed individually; a paid 2–3 month market test can be arranged.'}
+                : 'Your local sales partner in the Czech Republic and Slovakia: we research your market, find the right companies and open conversations in your name. We can generate qualified leads for your team or, by agreement, represent you at meetings, lead commercial negotiations and take opportunities through to contract signing. Scope and pricing are agreed individually; a paid 2–3 month market test can be arranged.'}
             </p>
             {!isCs && (
               <p style={{ fontSize: '0.95rem', color: 'var(--text-muted)', margin: '-20px auto 32px', maxWidth: '640px' }}>
@@ -166,7 +166,7 @@ export default async function SalesRepCzPage({
                 {isCs ? 'Domluvit nezávazný hovor' : 'Discuss your Czech market entry'}
               </a>
               <Link
-                href={base}
+                href={isCs ? base : '#how-the-engagement-works'}
                 style={{
                   display: 'inline-block',
                   border: '1px solid var(--border)',
@@ -214,7 +214,7 @@ export default async function SalesRepCzPage({
                   title: isCs ? 'Předáme vám zájemce' : 'Representation at negotiations',
                   body: isCs
                     ? 'Vy vstupujete do procesu až ve chvíli, kdy firma odpoví, že má zájem o schůzku. Dostanete přehled o firmě, jejich reakci a doporučení na další kroky. Vy se soustředíte na uzavírání — my dodáváme příležitosti.'
-                    : 'When a company shows interest, we stay involved. We help you prepare for meetings, navigate Czech business culture, and — where needed — can directly represent you at first-stage negotiations.',
+                    : 'When a company shows interest, we can hand the qualified opportunity to your team. By agreement, we can also represent you at meetings, lead commercial negotiations and follow the opportunity through to contract signing.',
                 },
               ].map((item) => (
                 <div
@@ -241,11 +241,21 @@ export default async function SalesRepCzPage({
               <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, marginBottom: '24px' }}>We agree the scope and responsibilities before starting. The initial engagement can include:</p>
               <ul style={{ color: 'var(--text-muted)', lineHeight: 1.9, paddingLeft: '22px' }}>
                 <li>Research of your target market, relevant companies and competitors.</li>
-                <li>Target lists, personalised email and LinkedIn outreach in your name, and follow-ups.</li>
+                <li>Target lists, personalised phone and LinkedIn outreach in your name, and follow-ups through appropriate channels.</li>
                 <li>Handling replies, qualifying interest and arranging first meetings.</li>
+                <li>Ongoing communication with existing Czech customers, including retail chains and other business partners.</li>
                 <li>Reporting on outreach, responses, qualified prospects, meetings and market feedback.</li>
               </ul>
-              <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, marginTop: '16px' }}>By agreement, we can also join local business meetings, represent you at initial negotiations and support commercial follow-up. We agree who leads negotiations and closes each opportunity.</p>
+              <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, marginTop: '16px' }}>You can choose the level of support: we can deliver qualified leads and meetings to your team, or represent your company at meetings, lead commercial negotiations and work towards closing the contract. We agree responsibilities and authority before starting.</p>
+            </section>
+          )}
+
+          {!isCs && (
+            <section style={{ marginBottom: '80px' }}>
+              <h2 style={{ fontSize: '1.8rem', fontWeight: 700, marginBottom: '16px' }}>A long-term local partner for your Czech customers</h2>
+              <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, maxWidth: '720px' }}>
+                We prefer long-term partnerships that allow us to build a consistent presence for your business in the Czech Republic. Beyond finding new customers, we can maintain communication with your existing accounts, including retail chains and other business partners, represent you at meetings and support ongoing commercial discussions. We agree the scope of representation and decision-making authority with you in advance.
+              </p>
             </section>
           )}
 
@@ -258,6 +268,11 @@ export default async function SalesRepCzPage({
                 <div style={{ border: '1px solid var(--border)', borderRadius: '16px', padding: '24px' }}><h3>Salesbot and CRM</h3><p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>Our tools help us research prospects, prepare outreach and keep companies, conversations and next steps together. Reporting and access are agreed with you.</p></div>
                 <div style={{ border: '1px solid var(--border)', borderRadius: '16px', padding: '24px' }}><h3>Custom sales tools</h3><p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>When your process needs more, we can discuss a tailored CRM, integrations or an interactive product presentation as a separate agreed scope.</p></div>
               </div>
+              <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, marginTop: '20px' }}>
+                We use public sources to research potential Czech customers and verify company details. Our{' '}
+                <Link href="/en/resources/czech-business-companies-register" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Czech business register guide and company lookup</Link>{' '}
+                can help you check a company&apos;s registration information.
+              </p>
             </section>
           )}
 
@@ -267,8 +282,9 @@ export default async function SalesRepCzPage({
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '20px' }}>
                 <div style={{ border: '1px solid var(--border)', borderRadius: '16px', padding: '24px' }}><h3>Whistlelink</h3><p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>Whistleblowing SaaS · Sweden<br />37 qualified leads over a 2-month trial.</p></div>
                 <div style={{ border: '1px solid var(--border)', borderRadius: '16px', padding: '24px' }}><h3>Bierbauer &amp; Söhne</h3><p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>Agricultural machinery · Germany<br />Ongoing lead generation across the Czech and Slovak markets.</p></div>
+                <div style={{ border: '1px solid var(--border)', borderRadius: '16px', padding: '24px' }}><h3>SavvyLockers</h3><p style={{ color: 'var(--text-muted)', lineHeight: 1.7 }}>Smart lockers · B2B<br />5+ enquiries in one month.</p></div>
               </div>
-              <p style={{ color: 'var(--text-muted)', marginTop: '16px' }}>Specific references and recommendations are available on request.</p>
+              <p style={{ color: 'var(--text-muted)', marginTop: '16px' }}>These examples describe lead generation results, not signed contracts. Specific references and recommendations are available on request.</p>
             </section>
           )}
 
@@ -316,6 +332,19 @@ export default async function SalesRepCzPage({
                 ? 'AI obchodník pracuje 24/7, nechodí na oběd a nevyhoří. Vy průběžně vidíte výsledky a platíte měsíční paušál od 3 600 Kč — zlomek nákladů na vlastního zaměstnance.'
                 : 'After the testing phase, you know exactly: how many Czech companies responded positively to your pitch, how they react to your value proposition, and whether it makes sense to scale or adjust the approach. You decide based on data — not assumptions.'}
             </p>
+            {!isCs && (
+              <div style={{ marginTop: '28px' }}>
+                <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '12px' }}>What you receive after the market test</h3>
+                <ul style={{ color: 'var(--text-muted)', lineHeight: 1.9, paddingLeft: '22px' }}>
+                  <li>A target account list for the agreed Czech market segment.</li>
+                  <li>A summary of companies approached and responses received.</li>
+                  <li>Qualified opportunities and feedback from meetings.</li>
+                  <li>Recurring objections and insights about your offer.</li>
+                  <li>A recommendation on whether to continue, adjust the approach or investigate another segment.</li>
+                </ul>
+                <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, marginTop: '12px' }}>The scope, activity level and reporting are agreed before the paid test starts.</p>
+              </div>
+            )}
           </section>
 
           {/* Why CZ */}
@@ -331,16 +360,16 @@ export default async function SalesRepCzPage({
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px' }}>
               {[
                 {
-                  title: isCs ? 'Firmy bez vlastního obchodníka' : '500,000+ active B2B companies',
+                  title: isCs ? 'Firmy bez vlastního obchodníka' : 'Find relevant Czech companies',
                   body: isCs
                     ? 'Potřebujete pravidelně oslovovat nové firmy, ale nenajímáte obchodníka na plný úvazek. Externí obchodník rozjede oslovování bez náboru — do 48 hodin od nastavení.'
-                    : 'The Czech business register contains hundreds of thousands of active companies. Our system searches relevant segments and identifies those that match your ideal customer profile.',
+                    : 'We use public company information and other relevant sources to identify businesses that match your agreed target segment.',
                 },
                 {
-                  title: isCs ? 'Obchodní týmy, které chtějí čas na uzavírání' : 'High B2B email response rates',
+                  title: isCs ? 'Obchodní týmy, které chtějí čas na uzavírání' : 'Start conversations by phone',
                   body: isCs
                     ? 'Vaši obchodníci se mají věnovat jednání a domluvě. Vyhledávání firem, první oslovení a follow-upy necháte na nás — předáváme jen zájemce připravené na schůzku.'
-                    : 'Personalised cold email works better in Czech Republic than in oversaturated markets like the UK or US. Czech decision-makers respond to relevant, well-written outreach.',
+                    : 'We prioritise personal calls to relevant companies where the source and purpose of the number permit marketing contact. We agree appropriate channels and follow-up with you before outreach.',
                 },
                 {
                   title: isCs ? 'Firmy testující nový segment nebo službu' : 'Gateway to Central Eastern Europe',
@@ -366,7 +395,7 @@ export default async function SalesRepCzPage({
           </section>
 
           {/* Pricing teaser */}
-          <section style={{ marginBottom: '80px' }}>
+          <section id="how-the-engagement-works" style={{ marginBottom: '80px' }}>
             <h2 style={{ fontSize: '1.8rem', fontWeight: 700, marginBottom: '16px' }}>
               {isCs ? 'Jak spolupráce probíhá' : 'How the engagement works'}
             </h2>
@@ -394,7 +423,7 @@ export default async function SalesRepCzPage({
                   duration: isCs ? 'od 3. měsíce' : 'from month 4',
                   body: isCs
                     ? 'Na základě dat rozhodneme, jak pokračovat — zvýšit objem, oslovit jiný segment nebo rozšířit kanály. Rozhodujete se na základě čísel, ne pocitů.'
-                    : 'We review the results and decide together whether to continue, change the target segment or agree a broader scope of representation.',
+                    : 'We review the results and decide together whether to continue, change the target segment or expand into long-term representation and communication with your existing Czech customers.',
                 },
               ].map((item) => (
                 <div
